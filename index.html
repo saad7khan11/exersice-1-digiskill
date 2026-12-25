@@ -4,72 +4,69 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Daily Task</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <header>
-        <h1>My Daily Task</h1>
+    <header class="m-2">
+        <h1 class="text-center font-bold text-2xl">My Daily Task</h1>
     </header>
     <main>
-        <form>
-            <input type="text" placeholder="Task Title">
-            <input type="date">
-            <select>
+        <form class="flex gap-6 justify-center">
+            <input class="text-center border-2" type="text" placeholder="Task Title">
+            <input class="border-2" type="date">
+            <select class="border-2">
                 <option>Low</option>
                 <option>Medium</option>
                 <option>High</option>
             </select>
-            <button>Add Task</button>
+            <button class="btn">Add Task</button>
         </form>
-        <div class="filterBtn">
-            <button>All</button>
-            <button>Active</button>
-            <button>Completed</button>
+        <div class="flex justify-center gap-6 m-2">
+            <button class="filterbtn">All</button>
+            <button class="filterbtn">Active</button>
+            <button class="filterbtn">Completed</button>
         </div>
-        <ul>
+        <ul class="grid justify-center">
             <li>
-                <label>
-                    <input type="checkbox">Read Quran
-                </label>
-                <span>High</span>
-                <span>25/12/2026</span>
-                <button>Edit</button>
-                <button>Delete</button>
+                <input type="checkbox">
+                <span class="tasktitle compeleted">Read Quran</span>
+                <span class="high">High</span>
+                <span class="date">25/12/2026</span>
+                <button class="btn">Edit</button>
+                <button class="btn">Delete</button>
             </li>
             <li>
-                <label>
-                    <input type="checkbox">Read Quran
-                </label>
-                <span>High</span>
-                <span>25/12/2026</span>
-                <button>Edit</button>
-                <button>Delete</button>
+                <input type="checkbox">
+                <span class="tasktitle">Running</span>
+                <span class="low">Low</span>
+                <span class="date">25/12/2026</span>
+                <button class="btn">Edit</button>
+                <button class="btn">Delete</button>
             </li>
             <li>
-                <label>
-                    <input type="checkbox">Cycling
-                </label>
-                <span>Low</span>
-                <span>25/12/2026</span>
-                <button>Edit</button>
-                <button>Delete</button>
+                <input type="checkbox">
+                <span class="tasktitle compeleted">Gym</span>
+                <span class="high">High</span>
+                <span class="date">25/12/2026</span>
+                <button class="btn">Edit</button>
+                <button class="btn">Delete</button>
             </li>
             <li>
-                <label>
-                    <input type="checkbox">Running
-                </label>
-                <span>Medium</span>
-                <span>25/12/2026</span>
-                <button>Edit</button>
-                <button>Delete</button>
+                <input type="checkbox">
+                <span class="tasktitle">Buy Grocery</span>
+                <span class="medium">Medium</span>
+                <span class="date">25/12/2026</span>
+                <button class="btn">Edit</button>
+                <button class="btn">Delete</button>
             </li>
             <li>
-                <label>
-                    <input type="checkbox">Buy Groceries
-                </label>
-                <span>Low</span>
-                <span>28/12/2026</span>
-                <button>Edit</button>
-                <button>Delete</button>
+                <input type="checkbox">
+                <span class="tasktitle">Cycling</span>
+                <span class="low">Low</span>
+                <span class="date">25/12/2026</span>
+                <button class="btn">Edit</button>
+                <button class="btn">Delete</button>
             </li>
         </ul>
     </main>
